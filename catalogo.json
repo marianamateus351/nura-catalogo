@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28-cien-serum",
+ "version": "2026-11-28-fino",
  "marcas": [
   {
    "key": "larocheposay",
@@ -186499,6 +186499,21 @@
       "4973513134639"
      ],
      "inci": "Aceite de coco, aceite de girasol, aceite de oliva, manteca de karité, sabor almendras, aceite de almendras dulces, almendras"
+    }
+   ]
+  },
+  {
+   "key": "fino",
+   "nombre": "Fino (Fine Today)",
+   "productos": [
+    {
+     "nombre": "Fino Premium Touch Mascarilla capilar (230 g)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "4550516493583"
+     ],
+     "inci": "Water, Sorbitol, Dimethicone, Isopentyldiol, Behenyl Alcohol, Behentrimonium Chloride, Stearyl Alcohol, Aminopropyl Dimethicone, Hydroxypropyl Arginine Lauryl/Myristyl Ether HCl, Squalane, Steartrimonium Chloride, Glutamic Acid, Trehalose, PEG-90M, PCA, Phytosteryl/Octyldodecyl Lauroyl Glutamate, Royal Jelly Extract, Lactic Acid, Hydrolyzed Conchiolin Protein, Isopropyl Alcohol, Cetyl Alcohol, Alcohol, Octyldodecanol, Salicylic Acid, Disodium EDTA, Butylene Glycol, Amodimethicone, PPG-2-Deceth-12, Silica, Glycerin, BHT, Tocopherol, Phenoxyethanol, Sodium Benzoate, Fragrance, CI 15985"
     }
    ]
   }

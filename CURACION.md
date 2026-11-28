@@ -5624,6 +5624,18 @@ ni Bodyplus (marcas blancas: solo revendedores, no cumplen el punto 5). Las 52 l
 - **Quedan**: maquillaje 74 en `amazon_pendientes.json` (Lavera 48, Deliplus 26) + 2 de marca blanca sin buscar; 591 dudosos y
   1.088 sin ficha. Hogar, 22 con enlace de 137.
 
+### 2026-11-28 · Fino Premium Touch Mascarilla capilar 230 g (`4550516493583`), aportación con fotos — catálogo 2026-11-28-fino
+Marca nueva `fino` ("Fino (Fine Today)", antes Shiseido; Japón). Fotos de Storage (`4550516493583_1795895976331.jpg` y
+`..._trasera_1795895978022.jpg`); el código impreso en la foto casa. **La etiqueta solo trae la lista en japonés** (成分, versión
+`M110980-202`); se pasa a INCI con las equivalencias estándar de los nombres japoneses (水 Water, ソルビトール Sorbitol, イソペンチル
+ジオール Isopentyldiol, アルキル(C12,14)オキシヒドロキシプロピルアルギニンHCl = Hydroxypropyl Arginine Lauryl/Myristyl Ether HCl,
+加水分解コンキオリン Hydrolyzed Conchiolin Protein, BG Butylene Glycol, EDTA-2Na Disodium EDTA, 香料 Fragrance, **黄5 = 黄色5号 =
+CI 15985** (amarillo anaranjado, no la tartracina)…), en el mismo orden. **INCIDecoder tiene otra versión** de la fórmula (con
+Hydrogenated Rapeseed Alcohol y Polyquaternium-64, sin ácido salicílico, EDTA, amodimeticona ni glicerina): los nombres que
+comparten casan con la traducción, pero manda la etiqueta de este envase. Avisos (detector 2026-11-19a): fragancia (Emergente
+por aclarado), BHT, fenoxietanol (Emergente por aclarado) y ácido salicílico ("otros riesgos"). Sin falsos positivos ni
+negativos. Fuera de Alternativas (perfume). Regresión: limpios.json igual.
+
 ### 2026-11-28 · Cien (Lidl): dos cremas de día, aportaciones con fotos — catálogo 2026-11-28-cien
 Fotos de Storage (`4056489576334_…` y `4335619259973_…`, frente y trasera), listas leídas con zoom, enteras y legibles.
 - **Cien Gold Crema hidratante de día 24K 50 ml** (`4056489576334`; el código, del escaneo: no sale en la foto). Avisos:
