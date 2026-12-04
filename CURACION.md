@@ -5624,6 +5624,13 @@ ni Bodyplus (marcas blancas: solo revendedores, no cumplen el punto 5). Las 52 l
 - **Quedan**: maquillaje 74 en `amazon_pendientes.json` (Lavera 48, Deliplus 26) + 2 de marca blanca sin buscar; 591 dudosos y
   1.088 sin ficha. Hogar, 22 con enlace de 137.
 
+### 2026-12-04 · Saigu Cosmetics (España, maquillaje natural) — pedido de Mariana: NO SE PUEDE cargar por ahora
+`saigucosmetics.com` es Shopify (daría lista y EAN por producto), pero responde con verificación antibots ("Verifying your
+connection…") ya al sitemap: **no se salta ni se reintenta**, ni se prueban otros dominios de la marca. Sin otra fuente con
+lista + código: no está en Open Beauty Facts (0), ni en Douglas España; INCIDecoder tiene algunas listas (corrector, base
+fluida) pero sin EAN y es fuente de terceros. Vías: (1) que la marca mande sus fichas (INCI + EAN), con correo redactado y
+enviado solo con el OK de Mariana; (2) aportaciones con fotos de las usuarias, producto a producto.
+
 ### 2026-11-28 · Fino Premium Touch Mascarilla capilar 230 g (`4550516493583`), aportación con fotos — catálogo 2026-11-28-fino
 Marca nueva `fino` ("Fino (Fine Today)", antes Shiseido; Japón). Fotos de Storage (`4550516493583_1795895976331.jpg` y
 `..._trasera_1795895978022.jpg`); el código impreso en la foto casa. **La etiqueta solo trae la lista en japonés** (成分, versión
