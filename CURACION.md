@@ -5624,7 +5624,35 @@ ni Bodyplus (marcas blancas: solo revendedores, no cumplen el punto 5). Las 52 l
 - **Quedan**: maquillaje 74 en `amazon_pendientes.json` (Lavera 48, Deliplus 26) + 2 de marca blanca sin buscar; 591 dudosos y
   1.088 sin ficha. Hogar, 22 con enlace de 137.
 
-### 2026-12-04 · Saigu Cosmetics (España, maquillaje natural) — pedido de Mariana: NO SE PUEDE cargar por ahora
+### 2026-12-04 · Saigu Cosmetics — CARGADA por Maquillalia como fuente única (decisión de Mariana) — catálogo 2026-12-04-saigu
+**Mariana, 2026-12-04: "Obvio vamos con esta info que tenemos ya".** Excepción a la regla de la segunda fuente idéntica: la
+web de la marca está tras verificación antibots, Industrial Beauty dio 429 e INCI Beauty, Cloudflare (no se reintentaron);
+Dulce Calvo y Douglas no dan lista; INCIDecoder tiene 3 productos pero con otra versión de la fórmula. **Fuente: Maquillalia**
+(categorías de Saigu, 113 fichas, todas con `gtin13` 8437019…/8437031…; pestaña "Ingredientes"). Entran **85 códigos en 45
+entradas** (regla de tonos: misma lista juntos; si cambian pigmentos u otros ingredientes, entrada aparte con el tono en el
+nombre; ediciones Mediterranean Glam/Glow aparte). Fuera **28 sin lista** (Barra de labios Velvet Aitana/Elena/Gala/Paz/Victoria,
+Melting Glow normales, Lápiz de labios Bloom/Bright Red/Chai/Hot tea/Vintage Rosé, colorete Audrey, sombras One Touch Atenea/
+Hera/Venus, lápices Mocha Brown y Satin Bronze, edición Golden Plum, packs y set).
+- **Limpieza de las listas** (transcripción de la tienda con erratas): "HYALURONA-TE", "TOCO-PHEROL", "GLYCERVLBEHE-NATE",
+  "Cl/Ci 77…" → "CI", "BETA SISTOSTEROL" → Beta-Sitosterol, "CARPYLYL" → Caprylyl, "PHYTOS-TERYL…STEAR YL", "COMMUNISSEEDOIL",
+  "ISOSTERAYL", "PEELCERA", "CERIFE-RA", "TETRASTEARATETRIACETATE"…; fuera "INCI:", "INGREDIENTES:" y "Peso… PAO…". La paleta
+  Terra trae tres listas (mate, negra, metálicas): se unen sin repetir. "[+/- …]" se conserva (colorantes según tono).
+- **Nombres**: "Polvos translúcidos efecto terciopelo" con la grafía de la marca (Maquillalia: "traslúcidos"). El bálsamo labial
+  sin tono y sin colorantes: "(sin color)".
+- **Detector 2026-11-28a**: limpios 23 entradas (corrector, iluminadores, brillos Melting Plump, perfiladores Perfilado Sedoso,
+  lápices Delineado Infinito, máscara Click & Long, sombras One Touch y Matte, paleta Terra, bálsamo sin color). Con "aroma"
+  (fragancia en maquillaje, sabor en labiales) o "parfum": bases, coloretes, bronceadores, labiales Velvet/cremosa/Melting Glow,
+  bálsamos con color, sérum, elixir, gel y aceite. Polvos translúcidos: dióxido de titanio en polvo suelto. Revisión de falsos
+  positivos y negativos: la etil vainillina (aroma con nombre) no avisa, como la esencia de almendra. **Dudas para rediseño**:
+  el `soloSiNombre` del dióxido de titanio solo acepta "translúcidos", no "traslúcidos" (las dos grafías son correctas); la
+  máscara Click & Long lleva Polyurethane-99, que no está en la ficha de microplásticos (sí -11 y -33; probablemente es un
+  formador de película, no una partícula).
+- **Alternativas 2026-12-04a**: +23 de Saigu (2.449 → 2.472), no sale ninguna. Sin enlace de Amazon (no tiene fichas propias en
+  amazon.es). Fechas con el arreglo del clon superficial.
+- **Si llega la foto de una usuaria** y la lista no coincide con la de Maquillalia, manda la foto.
+
+#### (nota anterior, mismo día)
+2026-12-04 · Saigu Cosmetics (España, maquillaje natural) — pedido de Mariana: NO SE PUEDE cargar por ahora
 `saigucosmetics.com` es Shopify (daría lista y EAN por producto), pero responde con verificación antibots ("Verifying your
 connection…") ya al sitemap: **no se salta ni se reintenta**, ni se prueban otros dominios de la marca. Sin otra fuente con
 lista + código: no está en Open Beauty Facts (0), ni en Douglas España; INCIDecoder tiene algunas listas (corrector, base

@@ -1,5 +1,5 @@
 {
- "version": "2026-11-28-fino",
+ "version": "2026-12-04-saigu",
  "marcas": [
   {
    "key": "larocheposay",
@@ -186514,6 +186514,457 @@
       "4550516493583"
      ],
      "inci": "Water, Sorbitol, Dimethicone, Isopentyldiol, Behenyl Alcohol, Behentrimonium Chloride, Stearyl Alcohol, Aminopropyl Dimethicone, Hydroxypropyl Arginine Lauryl/Myristyl Ether HCl, Squalane, Steartrimonium Chloride, Glutamic Acid, Trehalose, PEG-90M, PCA, Phytosteryl/Octyldodecyl Lauroyl Glutamate, Royal Jelly Extract, Lactic Acid, Hydrolyzed Conchiolin Protein, Isopropyl Alcohol, Cetyl Alcohol, Alcohol, Octyldodecanol, Salicylic Acid, Disodium EDTA, Butylene Glycol, Amodimethicone, PPG-2-Deceth-12, Silica, Glycerin, BHT, Tocopherol, Phenoxyethanol, Sodium Benzoate, Fragrance, CI 15985"
+    }
+   ]
+  },
+  {
+   "key": "saigu",
+   "nombre": "Saigu Cosmetics",
+   "productos": [
+    {
+     "nombre": "Aceite desmaquillante Calma para pieles sensibles",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315054"
+     ],
+     "inci": "Tripelargonin, Coco-Caprylate/Caprate, Helianthus Annuus Seed Oil, Polyglyceryl-4 Oleate, Olea Europaea Fruit Oil, Grape Seed Oil Polyglyceryl-6 Esters, Calendula Officinalis Flower Extract, Pinus Sylvestris Bark Extract, Glycine Soja Oil, Aroma, Tocopherol, Beta-sitosterol, Squalene"
+    },
+    {
+     "nombre": "Bálsamo labial hidratante efecto brillo (tonos Brownie, Caramel, Cupcake)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019316389",
+      "8437019316365",
+      "8437019316372"
+     ],
+     "inci": "DIMER DILINOLEYL DIMER DILINOLEATE, PHYTOSTERYL/ISOSTEARYL/CETYL/STEARYL/BEHENYL DIMER DILINOLEATE, RICINUS COMMUNIS SEEDOIL, ISOSTEARYL ISOSTEARATE, RHUS VERNICIFLUA PEEL CERA, HYDROGENATED CASTOR OIL, POLYGLYCERYL-2 DIISOSTEARATE, BUTYROSPERMUM PARKII BUTTER, COPERNICIA CERIFERA WAX, SILICA DIMETHYLSILYLATE, HYDROLYZED SODIUM HYALURONATE, CERAMIDE NP, TRIOLEIN, GLYCINE SOJA OIL, GLYCERYL CAPRYLATE, LIMNANTHES ALBA SEED OIL, TOCOPHEROL, GLYCERYL DIOLEATE, BETA-SITOSTEROL, GLYCERYL BEHENATE, SQUALENE, AROMA, [+/- CI 77891, CI 77492, CI 77491, CI 15850, CI 42090]"
+    },
+    {
+     "nombre": "Bálsamo labial hidratante efecto brillo (sin color)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315603"
+     ],
+     "inci": "DIMER DILINOLEYL DIMER DILINOLEATE, PHYTOSTERYL/ISOSTEARYL/CETYL/STEARYL/BEHENYL DIMER DILINOLEATE, RICINUS COMMUNIS (CASTOR) SEED OIL, ISOSTEARYL ISOSTEARATE, RHUS VERNICIFLUA PEEL CERA, HYDROGENATED CASTOR OIL, POLYGLYCERYL-2 DIISOSTEARATE, BUTYROSPERMUM PARKII BUTTER, COPERNICIA CERIFERA (CARNAUBA) WAX, CERAMIDE NP, TRIOLEIN, HYDROLYZED SODIUM HYALURONATE, GLYCINE SOJA OIL, GLYCERYL CAPRYLATE, LIMNANTHES ALBA SEED OIL, ETHYL VANILLIN, TOCOPHEROL, GLYCERYL DIOLEATE, BETA-SITOSTEROL, GLYCERYL BEHENATE, SQUALENE"
+    },
+    {
+     "nombre": "Barra de labios cremosa (tono Vega)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314866"
+     ],
+     "inci": "TRIPELARGONIN, RICINUS COMMUNIS SEED OIL, TRIOLEIN, GLYCERYL DIOLEATE, ORYZA SATIVA (RICE) CERA (WAX), EUPHORBIA CERIFERA CERA, C10-18 TRIGLYCERIDES, NYLON-11, RHUS SUCCEDANEA FRUIT CERTA, BUTYROSPERMUM PARKII BUTTER, SHOREA ROBUSTA RESIN, AROMA, OLEA EUROPAEA FRUIT OIL, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, HYDROLYZED SODIUM HYALURONATE, SQUALENE, ROSMARINUS OFFICINALIS LEAF EXTRACT, TOCOPHEROL, HELIANTHUS ANNUUS SEED OIL, GLYCERYL CAPRYLATE, GLYCERYL BEHENATE, GLYCINE SOJA OIL, BETA-SITOSTEROL, [+/- CI 15850, CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Barra de labios Velvet",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315924",
+      "8437019315979",
+      "8437019315955",
+      "8437019315948"
+     ],
+     "inci": "COCO-CAPRYLATE/CAPRATE, ORYZA SATIVA CERA, SILICA, TRIPELARGONIN, RHUS SUCCEDANEA FRUIT CERA, NYLON-11, AROMA, EUPHORBIA CERIFERA CERA, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, SHOREA ROBUSTA RESIN, GLYCERYL CAPRYLATE, OLEA EUROPAEA FRUIT OIL, SQUALENE, GLYCERYL BEHENATE, HYDROLYZED SODIUM HYALURONATE, GLYCINE SOJA OIL, HELIANTHUS ANNUUS SEED OIL, TOCOPHEROL, BETA-SITOSTEROL, ROSMARINUS OFFICINALIS LEAF EXTRACT, [+/- CI 15850, CI 77007, CI 77891, CI 77491, CI 77492, CI 77499]"
+    },
+    {
+     "nombre": "Base de maquillaje Piel Radiante",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314187",
+      "8437019314149",
+      "8437019314163",
+      "8437019314200",
+      "8437019314170",
+      "8437019314156",
+      "8437019314194"
+     ],
+     "inci": "AQUA, COCO-CAPRYLATE/CAPRATE, TRIPELARGONIN, COCONUT ALKANES, POLYGLYCERYL-3 POLYRICINOLEATE, GLYCERIN, SILICA, OLEA EUROPAEA (OLIVE) FRUIT OIL, SIMMONDSIA CHINENSIS SEED OIL, HYDROLYZED SODIUM HYALURONATE, ZINC SULFATE, SQUALENE, RHUS SUCCEDANEA FRUIT CERA, TOCOPHEROL, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, GLYCERYL BEHENATE, ORYZA SATIVA (RICE) BRAN CERA, POTASSIUM SORBATE, HYDROGENATED LECITHIN, Beta-Sitosterol, GLYCINE SOJA OIL, HYDROGENATED CASTOR OIL, SODIUM BENZOATE, PARFUM, SHOREA ROBUSTA RESIN, LACTIC ACID, [+/- CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Brillo de labios Melting Plump (tonos Chloe, Jolie, Russet)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314095",
+      "8437019314088",
+      "8437019314101"
+     ],
+     "inci": "MANGO BUTTER DIMER DILINOLEYL ESTERS/DIMER DILINOLEATE COPOLYMER, DIMER DILINOLEYL DIMER DILINOLEATE, POLYGLYCERYL-2 DIISOSTEARATE, ISOSTEARYL ISOSTEARATE, C9-12 ALKANE, SILICA DIMETHYL SILYLATE, RICINUS COMMUNIS SEED OIL, DISTEARDIMONIUM HECTORITE, SIMMONDSIA CHINENSIS SEED OIL, ETHYLHEXYL PALMITATE, PALMITOYL TRIPEPTIDE-1, LIMNANTHES ALBA SEED OIL, GLYCINE SOJA OIL, GLYCERYL OLEATE, GLYCERYL CAPRYLATE, ETHYL VANILLIN, TRIBEHENIN, GLYCERYL BEHENATE, TOCOPHEROL, BETA-SITOSTEROL, HYDROLYZED SODIUM HYALURONATE, SORBITAN ISOSTEARATE, SQUALENE, LACTIC ACID, [+/- CI 77891, CI 77492, CI 77491, CI 15850, CI 42090]"
+    },
+    {
+     "nombre": "Brillo de labios Melting Plump (tono Lyra)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314118"
+     ],
+     "inci": "MANGO BUTTER DIMER DILINOLEYL ESTERS/DIMER DILINOLEATE COPOLYMER, DIMER DILINOLEYL DIMER DILINOLEATE, POLYGLYCERYL-2 DIISOSTEARATE, ISOSTEARYL ISOSTEARATE, C9-12 ALKANE, SILICA DIMETHYL SILYLATE, DISTEARDIMONIUM HECTORITE, SIMMONDSIA CHINENSIS SEED OIL, CALCIUM SODIUM BOROSILICATE, ETHYLHEXYL PALMITATE, PALMITOYL TRIPEPTIDE-1, LIMNANTHES ALBA SEED OIL, GLYCINE SOJA OIL, GLYCERYL OLEATE, GLYCERYL CAPRYLATE, ETHYL VANILLIN, CI 77891, MICA, SILICA, TRIBEHENIN, GLYCERYL BEHENATE, TOCOPHEROL, BETA-SITOSTEROL, HYDROLYZED SODIUM HYALURONATE, CI 77491, TIN OXIDE, SORBITAN ISOSTEARATE, SQUALENE, CAESALPINIA SAPPAN BARK EXTRACT, LACTIC ACID"
+    },
+    {
+     "nombre": "Brillo de labios Melting Plump (tono Nebula)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314125"
+     ],
+     "inci": "MANGO BUTTER DIMER DILINOLEYL ESTERS/DIMER DILINOLEATE COPOLYMER, DIMER DILINOLEYL DIMER DILINOLEATE, POLYGLYCERYL-2 DIISOSTEARATE, ISOSTEARYL ISOSTEARATE, C9-12 ALKANE, SILICA DIMETHYL SILYLATE, DISTEARDIMONIUM HECTORITE, SIMMONDSIA CHINENSIS SEED OIL, ETHYLHEXYL PALMITATE, CALCIUM SODIUM BOROSILICATE, PALMITOYL TRIPEPTIDE-1, LIMNANTHES ALBA SEED OIL, GLYCINE SOJA OIL, GLYCERYL OLEATE, RICINUS COMMUNIS SEED OIL, GLYCERYL CAPRYLATE, ETHYL VANILLIN, TIN OXIDE, TRIBEHENIN, GLYCERYL BEHENATE, TOCOPHEROL, BETA-SITOSTEROL, HYDROLYZED SODIUM HYALURONATE, CI 77491, SILICA, CI 77891, CI 77492, SORBITAN ISOSTEARATE, SQUALENE, CI 15850, CI 42090, LACTIC ACID"
+    },
+    {
+     "nombre": "Bronceador en crema",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314668",
+      "8437019314675",
+      "8437019315719"
+     ],
+     "inci": "Tripelargonin, Coco-Caprylate/Caprate, Mica, Oleic/Linoleic/Linolenic Polyglycerides, Euphorbia Cerifera Cera, Silica, Copernicia Cerifera Cera, Butyrospermum Parkii Butter, Aroma, Oryza Sativa Bran Cera, Hydrogenated Castor Oil, Helianthus Annuus Seed Cera, Olea Europaea Fruit Oil, Simmondsia Chinensis Seed Oil, Glyceryl Caprylate, Brassica Campestris Seed Oil, Rhus Succedanea Fruit Cera, Helianthus Annuus Seed Oil, Rosmarinus Officinalis Leaf Extract, [+/- CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Bronceador en polvo",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315795",
+      "8437019315801",
+      "8437019315788"
+     ],
+     "inci": "MICA, ZINC STEARATE, SILICA, TRICAPRYLIN, TRILAURIN, BUTYROSPERMUM PARKII BUTTER, TRIHYDROXYSTEARIN, MACADAMIA INTEGRIFOLIA/TETRAPHYLLA SEED OIL, GLYCERYL CAPRYLATE, AROMA, P-ANISIC ACID, GLYCINE SOJA OIL, TOCOPHEROL, BETA-SITOSTEROL, SQUALENE, [+/- CI 77891, CI 77491, CI 77499, CI 77492]"
+    },
+    {
+     "nombre": "Bronceador en stick Melting Bronzer",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437031116066",
+      "8437031116059"
+     ],
+     "inci": "Tripelargonin, Mica, Sucrose Tetrastearate Triacetate, Oryza Sativa Bran Cera, Coco-Caprylate/Caprate, Shorea Robusta Resin, Helianthus Annuus Seed Oil, Silica, Butyrospermum Parkii Butter, Euphorbia Cerifera Cera/Candelilla Cera, Simmondsia Chinensis Seed Oil, Glycine Soja Oil, Rhus Succedanea Fruit Cera, Glyceryl Caprylate, Squalene, Aroma, Tocopherol, Beta-sitosterol, [+/- CI 77891, CI 77499, CI 77491, CI 77492, CI 77007]"
+    },
+    {
+     "nombre": "Colorete en crema (tonos Emma, Gigi, Rue)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315641",
+      "8437019315658",
+      "8437019315634"
+     ],
+     "inci": "TRIPELARGONIN, COCO-CAPRYLATE/CAPRATE, MICA, OLEIC/LINOLEIC/LINOLENIC POLYGLYCERIDES, EUPHORBIA CERIFERA CERA, SILICA, COPERNICIA CERIFERA CERA, ORYZA SATIVA BRAN CERA, BUTYROSPERMUM PARKII BUTTER, AROMA, OLEA EUROPAEA FRUIT OIL, SIMMONDSIA CHINENSIS SEED OIL, GLYCERYL CAPRYLATE, BRASSICA CAMPESTRIS SEED OIL, RHUS SUCCEDANEA FRUIT CERA, SHOREA ROBUSTA RESIN, SQUALANE, VEGETABLE OIL, ROSMARINUS OFFICINALIS LEAF EXTRACT, [+/- CI 77007, CI 77491, CI 77492, CI 77499, CI 77742, CI 77891]"
+    },
+    {
+     "nombre": "Colorete en crema (tonos Eva, Simon)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314613",
+      "8437019314392"
+     ],
+     "inci": "Tripelargonin, Coco-Caprylate/Caprate, Mica, Oleic/Linoleic/Linolenic Polyglycerides, Euphorbia Cerifera Cera, Silica, Copernicia Cerifera Cera, Butyrospermum Parkii Butter, Aroma, Oryza Sativa Bran Cera, Hydrogenated Castor Oil, Helianthus Annuus Seed Cera, Olea Europaea Fruit Oil, Simmondsia Chinensis Seed Oil, Glyceryl Caprylate, Brassica Campestris Seed Oil, Rhus Succedanea Fruit Cera, Helianthus Annuus Seed Oil, Rosmarinus Officinalis Leaf Extract, [+/- CI 77007, CI 77491, CI 77492, CI 77499, CI 77742, CI 77891]"
+    },
+    {
+     "nombre": "Colorete en polvo",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315740",
+      "8437019315726",
+      "8437019315757",
+      "8437019315733",
+      "8437019315771",
+      "8437019315764"
+     ],
+     "inci": "MICA, SILICA, ZINC STEARATE, TRICAPRYLIN, TRILAURIN, BUTYROSPERMUM PARKII BUTTER, TRIHYDROXYSTEARIN, MACADAMIA INTEGRIFOLIA/TETRAPHYLLA SEED OIL, GLYCERYL CAPRYLATE, AROMA, P-ANISIC ACID, GLYCINE SOJA OIL, TOCOPHEROL, BETA-SITOSTEROL, SQUALENE, [+/- CI 77891, CI 15850, CI 77491, CI 77499, CI 77492, CI 77007]"
+    },
+    {
+     "nombre": "Colorete en stick Melting Blush",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437031116028",
+      "8437031116042",
+      "8437031116011",
+      "8437031116035"
+     ],
+     "inci": "TRIPELARGONIN, MICA, SUCROSE TETRASTEARATE TRIACETATE, COCO-CAPRYLATE/CAPRATE, ORYZA SATIVA BRAN CERA, SHOREA ROBUSTA RESIN, HELIANTHUS ANNUUS SEED OIL, SILICA, BUTYROSPERMUM PARKII BUTTER, EUPHORBIA CERIFERA CERA /CANDELILLA CERA, SIMMONDSIA CHINENSIS SEED OIL, GLYCINE SOJA OIL, RHUS SUCCEDANEA FRUIT CERA, GLYCERYL CAPRYLATE, SQUALENE, AROMA, TOCOPHEROL, BETA-SITOSTEROL, [+/- CI 77891, CI 15850, CI 19140, CI 77491, CI 77499, CI 77492, CI 77007]"
+    },
+    {
+     "nombre": "Corrector Mirada Radiante",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315221",
+      "8437019315252",
+      "8437019314569",
+      "8437019315269",
+      "8437019315214",
+      "8437019314576"
+     ],
+     "inci": "AQUA, C13-15 ALKANE, COCONUT ALKANES, COCO-CAPRYLATE/CAPRATE, POLYGLYCERYL-3 POLYRICINOLEATE, GLYCERIN, SILICA, TRIPELARGONIN, DISTEARDIMONIUM HECTORITE, HEPTYLGLYCERIN, HYDROLYZED SODIUM HYALURONATE, SQUALENE, OLEA EUROPAEA (OLIVE) FRUIT OIL, SIMMONDSIA CHINENSIS SEED OIL, TOCOPHEROL, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, HYDROGENATED LECITHIN, ORYZA SATIVA (RICE) BRAN CERA, GLYCINE SOJA OIL, HYDROGENATED CASTOR OIL, Beta-Sitosterol, SODIUM CHLORIDE, GLYCERYL BEHENATE, RHUS SUCCEDANEA FRUIT CERA, SHOREA ROBUSTA RESIN, [+/- CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Elixir multi activo renovador Medianoche",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315283"
+     ],
+     "inci": "HYDROGENATED ETHYLHEXYL OLIVATE, TRIPELARGONIN, SIMMONDSIA CHINENSIS SEED OIL, HYDROGENATED OLIVE OIL UNSAPONIFIABLES, CARYODENDRON ORINOCENSE SEED OIL, VITIS VINIFERA SEED OIL, CAPRYLIC/CAPRIC TRIGLYCERIDE, NIGELLA SATIVA SEED OIL, BAKUCHIOL, MYROTHAMNUS FLABELLIFOLIA LEAF/STEM EXTRACT, TOCOPHEROL, BETA-SITOSTEROL, SQUALENE, GLYCINE SOJA OIL, PARFUM"
+    },
+    {
+     "nombre": "Gel limpiador Brisa para pieles sensibles",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315047"
+     ],
+     "inci": "AQUA, GLYCERIN, POLYGLYCERYL-4 PELARGONATE, MALTOOLIGOSYL GLUCOSIDE, LAURYL/MYRISTYL WHEAT BRAN/STRAW GLYCOSIDES, PENTYLENE GLYCOL, HYDROGENATED STARCH HYDROLYSATE, PROPANEDIOL, PYRUS MALUS FRUIT EXTRACT, ANONA CHERIMOLIA FRUIT EXTRACT, CITRUS AURANTIUM DULCIS FRUIT EXTRACT, CELLULOSE GUM, CAPRYLYL/CAPRYL WHEAT BRAN/STRAW GLYCOSIDES, ALGIN, PARFUM, SODIUM PHYTATE, LACTIC ACID, POTASSIUM SORBATE"
+    },
+    {
+     "nombre": "Iluminador líquido (tono Arya)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315542"
+     ],
+     "inci": "AQUA, COCO-CAPRYLATE/CAPRATE, MICA, TRIPELARGONIN, GLYCERIN, POLYGLYCERYL-6 POLYHYDROXYSTEARATE, POLYGLYCERYL-6 POLYRICINOLEATE, HYDROGENATED CASTOR OIL, SODIUM CHLORIDE, ZINC SULFATE, SIMMONDSIA CHINENSIS SEED OIL, OLEA EUROPAEA FRUIT OIL, BRASSICA CAMPESTRIS SEED OIL, POLYGLYCERIN-6, SODIUM BENZOATE, POTASSIUM SORBATE, VEGETABLE OIL, ROSMARINUS OFFICINALIS LEAF EXTRACT, TOCOPHEROL, ASCORBYL PALMITATE, LACTIC ACID, [+/- CI 77891, CI 77491, CI 77163]"
+    },
+    {
+     "nombre": "Iluminador líquido (tonos Ast, Maat, Nut)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314514",
+      "8437019314538",
+      "8437019314521"
+     ],
+     "inci": "Aqua, Coco-Caprylate/Caprate, Mica, Tripelargonin, Polyglyceryl-6 Polyhydroxystearate, Glycerin, Polyglyceryl-6 Polyricinoleate, Hydrogenated Castor Oil, Sodium Chloride, Zinc Sulfate, Olea Europaea Fruit Oil, Simmondsia Chinensis Seed Oil, Brassica Campestris Seed Oil, Sodium Benzoate, Tin Oxide, Potassium Sorbate, Helianthus Annuus Seed Oil, Rosmarinus Officinalis Leaf Extract, Lactic Acid, Ascorbyl Palmitate, Tocopherol, CI 77491, CI 77891"
+    },
+    {
+     "nombre": "Iluminador líquido (tono Gea)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314903"
+     ],
+     "inci": "Aqua, Coco-Caprylate/Caprate, Tripelargonin, Polyglyceryl-6 Polyhydroxystearate, Glycerin, Coconut Alkanes, Silica, Polyglyceryl-6 Polyricinoleate, Hydrogenated Castor Oil, Simmondsia Chinensis Seed Oil, Sodium Chloride, Zinc Sulfate, Olea Europaea Fruit Oil, Brassica Campestris Seed Oil, Hydrogenated Lecithin, Sodium Benzoate, Potassium Sorbate, Glycine Soja Oil, Helianthus Annuus Seed Oil, Rosmarinus Officinalis Leaf Extract, Tocopherol, Beta-Sitosterol, Ascorbyl Palmitate, Squalene, Lactic Acid, [+/- CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Lápiz de labios Perfilado Sedoso (tono Cold Cocoa)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314279"
+     ],
+     "inci": "C9-12 Alkane, CI 77891, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, Mica, Sucrose Tetrastearate Triacetate, Hydrogenated Castor Oil, CI 77499, Synthetic Wax, CI 77491, CI 77742, Copernicia Cerifera Cera, CI 77492, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, Ethylhexyl Palmitate, Palmitoyl Tripeptide-1, Disteardimonium Hectorite, Tocopherol, Tribehenin, Propylene Carbonate, Sorbitan Isostearate, Lactic Acid"
+    },
+    {
+     "nombre": "Lápiz de labios Perfilado Sedoso (tono Dusty Nude)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314293"
+     ],
+     "inci": "C9-12 Alkane, Mica, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, Sucrose Tetrastearate Triacetate, Synthetic Wax, CI 77491, Hydrogenated Castor Oil, CI 77891, Copernicia Cerifera Cera, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, Ethylhexyl Palmitate, Palmitoyl Tripeptide-1, CI 77499, CI 77492, Disteardimonium Hectorite, Tocopherol, Tribehenin, Propylene Carbonate, Sorbitan Isostearate, Lactic Acid"
+    },
+    {
+     "nombre": "Lápiz de labios Perfilado Sedoso (tono Garnet Red)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314286"
+     ],
+     "inci": "Mica, C9-12 Alkane, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, CI 77491, Sucrose Tetrastearate Triacetate, Hydrogenated Castor Oil, Synthetic Wax, Copernicia Cerifera Cera, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, CI 77499, Ethylhexyl Palmitate, Palmitoyl Tripeptide-1, Disteardimonium Hectorite, CI 15850, Tocopherol, Tribehenin, Propylene Carbonate, Sorbitan Isostearate, Lactic Acid"
+    },
+    {
+     "nombre": "Lápiz de labios Perfilado Sedoso (tono Rich Brown)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314316"
+     ],
+     "inci": "C9-12 Alkane, Mica, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, CI 77742, Sucrose Tetrastearate Triacetate, CI 77499, Hydrogenated Castor Oil, Synthetic Wax, CI 77491, Copernicia Cerifera Cera, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, Ethylhexyl Palmitate, Palmitoyl Tripeptide-1, CI 15850, CI 77492, Kaolin, Disteardimonium Hectorite, Tocopherol, Tribehenin, Propylene Carbonate, Sorbitan Isostearate, Lactic Acid"
+    },
+    {
+     "nombre": "Lápiz de ojos Delineado Infinito (tono Azul Marino)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019316044"
+     ],
+     "inci": "C9-12 ALKANE, CI 77007, BIS-BEHENYL/ISOSTEARYL/PHYTOSTERYL DIMER DILINOLEYL DIMER DILINOLEATE, MICA, CI 77499, SUCROSE TETRASTEARATE TRIACETATE, HYDROGENATED CASTOR OIL, SYNTHETIC WAX, SILICA, CI 77891, COPERNICIA CERIFERA CERA, POLYGLYCERYL-4 DIISOSTEARATE/POLYHYDROXYSTEARATE/SEBACATE, CI 77510, KAOLIN, DISTEARDIMONIUM HECTORITE, TOCOPHEROL, PROPYLENE CARBONATE"
+    },
+    {
+     "nombre": "Lápiz de ojos Delineado Infinito (tono Ciruela Satinado)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019316068"
+     ],
+     "inci": "MICA, C9-12 ALKANE, BIS-BEHENYL/ISOSTEARYL/PHYTOSTERYL DIMER DILINOLEYL DIMER DILINOLEATE, CI 77499, SUCROSE TETRASTEARATE TRIACETATE, CI 77491, HYDROGENATED CASTOR OIL, SYNTHETIC WAX, CI 77891, POLYGLYCERYL-4 DIISOSTEARATE/POLYHYDROXYSTEARATE/SEBACATE, COPERNICIA CERIFERA CERA, SYNTHETIC FLUORPHLOGOPITE, DISTEARDIMONIUM HECTORITE, TOCOPHEROL, CI 77510, PROPYLENE CARBONATE, TIN OXIDE"
+    },
+    {
+     "nombre": "Lápiz de ojos Delineado Infinito (tonos Marrón Oscuro, Negro Intenso)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315450",
+      "8437019315443"
+     ],
+     "inci": "C9-12 ALKANE, MICA, BIS-BEHENYL/ISOSTEARYL/PHYTOSTERYL DIMER DILINOLEYL DIMER DILINOLEATE, SUCROSE TETRASTEARATE TRIACETATE, HYDROGENATED CASTOR OIL, SYNTHETIC WAX, COPERNICIA CERIFERA CERA, POLYGLYCERYL-4 DIISOSTEARATE/POLYHYDROXYSTEARATE/SEBACATE, TOCOPHEROL, DISTEARDIMONIUM HECTORITE, PROPYLENE CARBONATE, [+/- CI 77499, CI 77491, CI 77492, CI 77510]"
+    },
+    {
+     "nombre": "Lápiz de ojos Delineado Infinito (tono Wild Forest)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019316037"
+     ],
+     "inci": "C9-12 ALKANE, BIS-BEHENYL/ISOSTEARYL/PHYTOSTERYL DIMER DILINOLEYL DIMER DILINOLEATE, MICA, SUCROSE TETRASTEARATE TRIACETATE, CI 42090, HYDROGENATED CASTOR OIL, SYNTHETIC WAX, CI 77492, CI 77510, CI 77499, COPERNICIA CERIFERA CERA, POLYGLYCERYL-4 DIISOSTEARATE/POLYHYDROXYSTEARATE/SEBACATE, DISTEARDIMONIUM HECTORITE, TOCOPHEROL, PROPYLENE CARBONATE"
+    },
+    {
+     "nombre": "Máscara de pestañas Click & Long para ojos sensibles (tono Eclipse)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314989"
+     ],
+     "inci": "AQUA, EUPHORBIA CERIFERA CERA, PENTYLENE GLYCOL, POLYURETHANE-99, CETEARYL ALCOHOL, GLYCERYL STEARATE SE, SILICA, C10-18 TRIGLYCERIDES, COPERNICIA CERIFERA CERA, HELIANTHUS ANNUUS SEED CERA, ORYZA SATIVA CERA, RICINUS COMMUNIS SEED OIL, OLEA EUROPAEA FRUIT OIL, SIMMONDSIA CHINENSIS SEED OIL, CETEARYL GLUCOSIDE, XANTHAN GUM, SCLEROTIUM GUM, LECITHIN, PULLULAN, METHYLPROPANEDIOL, SODIUM PHYTATE, GLUCOSE, CAPRYLYL GLYCOL, PHENYLPROPANOL, ALCOHOL, SODIUM BICARBONATE, [+/- CI 77499]"
+    },
+    {
+     "nombre": "Colorete en crema edición Mediterranean Glam (tono Praia)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315665"
+     ],
+     "inci": "Tripelargonin, Coco-Caprylate/Caprate, Mica, Euphorbia Cerifera Cera/Candelilla Cera, Silica, Shorea Robusta Resin, Copernicia Cerifera Cera, Helianthus Annuus Seed Oil, Oryza Sativa Cera, Butyrospermum Parkii Butter, Simmondsia Chinensis Seed Oil, Glycine Soja Oil, Glyceryl Caprylate, Rhus Succedanea Fruit Cera, Squalene, Aroma, Tocopherol, Beta-sitosterol, [+/- CI 77491, CI 77499, CI 15850, CI 77891, CI 77492]"
+    },
+    {
+     "nombre": "Pintalabios Melting Glow edición Mediterranean Glam (tono Seline)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019315917"
+     ],
+     "inci": "Phytosteryl/Isostearyl/Cetyl/Stearyl/Behenyl Dimer Dilinoleate, Dimer Dilinoleyl Dimer, Dilinoleate, Isostearyl Isostearate, Polyglyceryl-2 Diisostearate, Ricinus Communis Seed Oil, Oryza Sativa Bran Cera, Euphorbia Cerifera Cera/Candelilla Cera, Butyrospermum Parkii Butter, Hydrogenated Castor Oil, Rhus Verniciflua Peel Cera, Simmondsia Chinensis Seed Oil, Hydrolyzed Sodium Hyaluronate, Limnanthes Alba Seed Oil, Rhus Succedanea Fruit Cera, Shorea Robusta Resin, Glycine Soja Oil, Glyceryl Caprylate, Copernicia Cerifera Wax, Aroma, Squalene, Tocopherol, Glyceryl Behenate, Beta-sitosterol, [+/- CI 77491, CI 77499, CI 77492, CI 15850, CI 77007, CI 77891]"
+    },
+    {
+     "nombre": "Barra de labios Melting Glow edición Mediterranean Glow (tono Moonlight)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314026"
+     ],
+     "inci": "Phytosteryl/Isostearyl/ Cetyl/ Stearyl/Behenyl Dimer Dilinoleate, Dimer Dilinoleyl Dimer Dilinoleate, Isostearyl Isostearate, Polyglyceryl-2 Diisostearate, Ricinus Communis Seed Oil, Oryza Sativa Bran Cera, Euphorbia Cerifera Cera/Candelilla Cera, Butyrospermum Parkii Butter, Hydrogenated Castor Oil, Rhus Verniciflua Peel Cera, Mica, Simmondsia Chinensis Seed Oil, CI 77891, Limnanthes Alba Seed Oil, CI 77491, Rhus Succedanea Fruit Cera, Shorea Robusta Resin, Glycine Soja Oil, Calcium Sodium Borosilicate, Calcium Aluminum Borosilicate, Glyceryl Caprylate, Copernicia Cerifera Wax, Aroma, Squalene, Silica, Tocopherol, Glyceryl Behenate, Beta-sitosterol, Hydrolyzed Sodium Hyaluronate, Tin Oxide"
+    },
+    {
+     "nombre": "Barra de labios Melting Glow edición Mediterranean Glow (tono Sunset dream)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314019"
+     ],
+     "inci": "Phytosteryl/Isostearyl/ Cetyl/ Stearyl/Behenyl Dimer Dilinoleate, Dimer Dilinoleyl Dimer Dilinoleate, Isostearyl Isostearate, Polyglyceryl-2 Diisostearate, Ricinus Communis Seed Oil, Oryza Sativa Bran Cera, Euphorbia Cerifera Cera/Candelilla Cera, Butyrospermum Parkii Butter, Hydrogenated Castor Oil, Rhus Verniciflua Peel Cera, Mica, Simmondsia Chinensis Seed Oil, CI 77891, Limnanthes Alba Seed Oil, Shorea Robusta Resin, Rhus Succedanea Fruit Cera, Calcium Sodium Borosilicate, Glycine Soja Oil, CI 77491, Glyceryl Caprylate, Copernicia Cerifera Wax, Squalene, Aroma, Calcium Aluminum Borosilicate, SILICA, Tocopherol, Glyceryl Behenate, Beta-sitosterol, Hydrolyzed Sodium Hyaluronate, Tin oxide, CAESALPINIA SAPPAN BARK EXTRACT"
+    },
+    {
+     "nombre": "Colorete en stick Melting Blush edición Mediterranean Glow (tono Wild Hibiscus)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314057"
+     ],
+     "inci": "Tripelargonin, Mica, Sucrose Tetrastearate Triacetate, Coco-Caprylate/Caprate, Oryza Sativa Bran Cera, Shorea Robusta Resin, Helianthus Annuus Seed Oil, Silica, Butyrospermum Parkii Butter, Euphorbia Cerifera Cera/Candelilla Cera, Simmondsia Chinensis Seed Oil, Glycine Soja Oil, Rhus Succedanea Fruit Cera, Glyceryl Caprylate, Squalene, Aroma, Tocopherol, Beta-sitosterol, [+/- CI 77891, CI 77491, CI 15850, CI 77492, CI 77499, CI 19140]"
+    },
+    {
+     "nombre": "Lápiz de ojos edición Mediterranean Glow (tono Satin Ivy)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314002"
+     ],
+     "inci": "Mica, C9-12 Alkane, Bis-Behenyl/Isostearyl/Phytosteryl Dimer Dilinoleyl Dimer Dilinoleate, CI 77891, Sucrose Tetrastearate Triacetate, Synthetic Wax, Hydrogenated Castor Oil, CI 77499, Polyglyceryl-4 Diisostearate/Polyhydroxystearate/Sebacate, Copernicia Cerifera Cera, CI 77491, Disteardimonium Hectorite, CI 77510, Tocopherol, Propylene Carbonate"
+    },
+    {
+     "nombre": "Polvos de sol Bronceado Mediterráneo edición Mediterranean Glow (tono Soft Tan)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314040"
+     ],
+     "inci": "Mica, Zinc Stearate, Silica, Tricaprylin, Trilaurin, Butyrospermum Parkii Butter, Trihydroxystearin, Macadamia Integrifolia/Tetraphylla Seed Oil, Glyceryl Caprylate, Aroma, p-Anisic Acid, Glycine Soja Oil, Tocopherol, Beta-sitosterol, Squalene, [+/- CI 77891, CI 77491, CI 77499, CI 77492]"
+    },
+    {
+     "nombre": "Sombra de ojos líquida One Touch edición Mediterranean Glow (tono Golden Hour)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314033"
+     ],
+     "inci": "AQUA, GLYCERIN, MICA, PROPANEDIOL, GLYCERYL STEARATE CITRATE, POLYGLYCERYL-3 STEARATE, SIMMONDSIA CHINENSIS SEED OIL, SODIUM CHLORIDE, PRUNUS ARMENIACA KERNEL OIL, GLYCERYL CAPRYLATE, HYDROGENATED LECITHIN, XANTHAN GUM, ACACIA SENEGAL GUM, CAPRYLHYDROXAMIC ACID, SODIUM PHYTATE, SODIUM BICARBONATE, TOCOPHEROL, ALCOHOL, [+/- CI 77491, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Paleta de sombras Terra",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314972"
+     ],
+     "inci": "MICA, SILICA, TRIPELARGONIN, ZINC STEARATE, TRIHYDROXYSTEARIN, TOCOPHEROL, SQUALENE, MACADAMIA INTEGRIFOLIA/TETRAPHYLLA SEED OIL, P-ANISIC ACID, GLYCINE SOJA OIL, GLYCERYL CAPRYLATE, BETA-SITOSTEROL, CI 77499, STEAROYL GLUTAMIC ACID, POLYHYDROXYSTEARIC ACID, OLIVE GLYCERIDES, [+/- CI 77491, CI 77492, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Polvos translúcidos efecto terciopelo",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314873"
+     ],
+     "inci": "HORDEUM VULGARE SEED FLOUR, MICA, SILICA, TRILAURIN, TRIPELARGONIN, GLYCERYL CAPRYLATE, LIMNANTHES ALBA (MEADOWFOAM) SEED OIL, P-ANISIC ACID, GLYCERYL BEHENATE, HYDROGENATED LECITHIN, HYDROLYZED SODIUM HYALURONATE, GLYCINE SOJA OIL, TOCOPHEROL, BETA-SITOSTEROL, CALCIUM CHLORIDE, SQUALENE, [+/- CI 77492, CI 77491, CI 77499, CI 77891]"
+    },
+    {
+     "nombre": "Sérum antiestrés y revitalizador Amanecer",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314262"
+     ],
+     "inci": "AQUA, TRIPELARGONIN, GLYCERIN, PROPANEDIOL, PENTYLENE GLYCOL, BUTYLENE GLYCOL, SODIUM HYALURONATE, LITHOPS PSEUDOTRUNCATELLA CALLUS LYSATE, MORINDA CITRIFOLIA CALLUS CULTURE LYSATE, XANTHAN GUM, PARFUM, SODIUM PHYTATE, SCLEROTIUM GUM, HIMANTHALIA ELONGATA EXTRACT, LECITHIN, PULLULAN, CITRIC ACID, LACTIC ACID, SILICA, CYAMOPSIS TETRAGONOLOBA GUM, PHYTIC ACID, NICOTIANA BENTHAMIANA HEXAPEPTIDE-40 SH-POLYPEPTIDE-76, NICOTIANA BENTHAMIANA HEXAPEPTIDE-40 SH-POLYPEPTIDE-47, CAPRYLIC/CAPRIC TRIGLYCERIDES, GLYCINE SOJA SEED EXTRACT"
+    },
+    {
+     "nombre": "Sombra de ojos líquida One Touch (tono Dragonfly)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437031116141"
+     ],
+     "inci": "AQUA, GLYCERIN, MICA, PROPANEDIOL, CI 77491, CI 77891, GLYCERYL STEARATE CITRATE, POLYGLYCERYL-3 STEARATE, SIMMONDSIA CHINENSIS SEED OIL, SODIUM CHLORIDE, PRUNUS ARMENIACA KERNEL OIL, GLYCERYL CAPRYLATE, HYDROGENATED LECITHIN, XANTHAN GUM, ACACIA SENEGAL GUM, CI 77510, CAPRYLHYDROXAMIC ACID, SODIUM PHYTATE, TIN OXIDE, SODIUM BICARBONATE, TOCOPHEROL, ALCOHOL"
+    },
+    {
+     "nombre": "Sombra de ojos líquida One Touch (tono Quartz)",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019314446"
+     ],
+     "inci": "AQUA, MICA, GLYCERIN, PROPANEDIOL, CI 77891, GLYCERYL STEARATE CITRATE, CI 77491, POLYGLYCERYL-3 STEARATE, SIMMONDSIA CHINENSIS SEED OIL, SODIUM CHLORIDE, PRUNUS ARMENIACA KERNEL OIL, GLYCERYL CAPRYLATE, HYDROGENATED LECITHIN, XANTHAN GUM, ACACIA SENEGAL GUM, CAPRYLHYDROXAMIC ACID, SODIUM PHYTATE, SODIUM BICARBONATE, TOCOPHEROL, ALCOHOL"
+    },
+    {
+     "nombre": "Sombra de ojos líquida One Touch Matte",
+     "include": [],
+     "exclude": [],
+     "barcodes": [
+      "8437019316501",
+      "8437019316495",
+      "8437019316488",
+      "8437019316471"
+     ],
+     "inci": "AQUA, GLYCERIN, MICA, PROPANEDIOL, GLYCERYL STEARATE CITRATE, POLYGLYCERYL-3 STEARATE, SIMMONDSIA CHINENSIS SEED OIL, SODIUM CHLORIDE, PRUNUS ARMENIACA KERNEL OIL, GLYCERYL CAPRYLATE, HYDROGENATED LECITHIN, XANTHAN GUM, ACACIA SENEGAL GUM, CAPRYLHYDROXAMIC ACID, SODIUM PHYTATE, SODIUM BICARBONATE, TOCOPHEROL, ALCOHOL, [+/- CI 77891, CI 77499, CI 77492, CI 77491, CI 15850]"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "version": "2026-11-19a",
+ "version": "2026-12-04a",
  "categorias": [
   {
    "key": "cuidado-personal",
@@ -4811,6 +4811,12 @@
        "fechaLista": "21-10-2026"
       },
       {
+       "nombre": "Corrector Mirada Radiante",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019315221",
+       "fechaLista": "04-12-2026"
+      },
+      {
        "nombre": "Corrector líquido de alta cobertura Velvet Skin tono 01 Light",
        "marca": "Sensilis",
        "barcode": "8428749805007",
@@ -7134,6 +7140,54 @@
        "barcode": "1210000801227",
        "fechaLista": "24-10-2026",
        "amazon": "https://www.amazon.es/dp/B0F29XWZK6"
+      },
+      {
+       "nombre": "Brillo de labios Melting Plump (tono Lyra)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314118",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Brillo de labios Melting Plump (tono Nebula)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314125",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Brillo de labios Melting Plump (tonos Chloe, Jolie, Russet)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314095",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Bálsamo labial hidratante efecto brillo (sin color)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019315603",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de labios Perfilado Sedoso (tono Cold Cocoa)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314279",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de labios Perfilado Sedoso (tono Dusty Nude)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314293",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de labios Perfilado Sedoso (tono Garnet Red)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314286",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de labios Perfilado Sedoso (tono Rich Brown)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314316",
+       "fechaLista": "04-12-2026"
       },
       {
        "nombre": "Barra de labios mate Own The Matte tono 01 Heart Breaker",
@@ -9808,6 +9862,12 @@
        "marca": "Rituals",
        "barcode": "8719134204209",
        "fechaLista": "03-10-2026"
+      },
+      {
+       "nombre": "Máscara de pestañas Click & Long para ojos sensibles (tono Eclipse)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314989",
+       "fechaLista": "04-12-2026"
       },
       {
        "nombre": "Máscara de pestañas de tratamiento de día Day Treatment Mascara",
@@ -13146,6 +13206,66 @@
        "fechaLista": "03-10-2026"
       },
       {
+       "nombre": "Lápiz de ojos Delineado Infinito (tono Azul Marino)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019316044",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de ojos Delineado Infinito (tono Ciruela Satinado)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019316068",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de ojos Delineado Infinito (tono Wild Forest)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019316037",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de ojos Delineado Infinito (tonos Marrón Oscuro, Negro Intenso)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019315450",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Lápiz de ojos edición Mediterranean Glow (tono Satin Ivy)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314002",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Paleta de sombras Terra",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314972",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Sombra de ojos líquida One Touch (tono Dragonfly)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437031116141",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Sombra de ojos líquida One Touch (tono Quartz)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314446",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Sombra de ojos líquida One Touch edición Mediterranean Glow (tono Golden Hour)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314033",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Sombra de ojos líquida One Touch Matte",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019316501",
+       "fechaLista": "04-12-2026"
+      },
+      {
        "nombre": "Sérum de pestañas y cejas Xpert Lashes & Brows",
        "marca": "Singuladerm",
        "barcode": "8436564666635",
@@ -14595,6 +14715,24 @@
        "barcode": "3616305400956",
        "fechaLista": "21-10-2026",
        "amazon": "https://www.amazon.es/dp/B0CRZ8B94P"
+      },
+      {
+       "nombre": "Iluminador líquido (tono Arya)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019315542",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Iluminador líquido (tono Gea)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314903",
+       "fechaLista": "04-12-2026"
+      },
+      {
+       "nombre": "Iluminador líquido (tonos Ast, Maat, Nut)",
+       "marca": "Saigu Cosmetics",
+       "barcode": "8437019314514",
+       "fechaLista": "04-12-2026"
       },
       {
        "nombre": "Corrector iluminador fluido Skin Glow Highlighter tono 01 Ivory",
