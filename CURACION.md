@@ -5650,6 +5650,15 @@ Hera/Venus, lápices Mocha Brown y Satin Bronze, edición Golden Plum, packs y s
 - **Alternativas 2026-12-04a**: +23 de Saigu (2.449 → 2.472), no sale ninguna. Sin enlace de Amazon (no tiene fichas propias en
   amazon.es). Fechas con el arreglo del clon superficial.
 - **Si llega la foto de una usuaria** y la lista no coincide con la de Maquillalia, manda la foto.
+- **Revisión de falsos positivos y negativos (2026-12-04, catálogo 2026-12-04-saigu-b)**, ingrediente a ingrediente en las 45
+  entradas: **positivos, 0 falsos** (solo saltan "Aroma", "Parfum" y CI 77891 en los polvos sueltos, todos reales).
+  **Negativos**: (1) **Nylon-11** (Barra de labios cremosa Vega y Barras Velvet) no salta: la ficha de microplásticos tiene
+  nylon-12, -6, -66, -6/12, -611 pero no nylon-11 → **falso negativo, alias para rediseño** ("nylon-11, nylon 11, polyamide-11").
+  En todo el catálogo solo lo llevan esos 2 y ya tenían aviso (aroma): Alternativas no cambia. (2) Polyurethane-99 (máscara Click
+  & Long) y (3) "traslúcidos": ya apuntados arriba. Sin aviso y correcto: etil vainillina, CI 15850/19140/42090 (en cosmética no
+  hay ficha de colorantes), bakuchiol, caléndula, alcohol, fenilpropanol, ácido p-anísico, benzoato y sorbato.
+  Erratas que quedaban, corregidas: "FRUIT CERTA", "COMMUNIS SEEDOIL", "Dimer Dilinoleyl Dimer, Dilinoleate" (partido en dos) e
+  "Isostearyl/ Cetyl/ Stearyl" (5 entradas). Limpios y Alternativas, igual.
 
 #### (nota anterior, mismo día)
 2026-12-04 · Saigu Cosmetics (España, maquillaje natural) — pedido de Mariana: NO SE PUEDE cargar por ahora
